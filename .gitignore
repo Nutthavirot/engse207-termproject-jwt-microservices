@@ -6,6 +6,11 @@ yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 
+# Secrets — ห้าม push ทุกกรณี!
+.env
+.env.*
+!.env.example
+
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
@@ -137,3 +142,14 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Docker data volumes
+*-db-data/
+
+# OS files
+.DS_Store
+Thumbs.db
